@@ -38,6 +38,7 @@ if(!require("grDevices",quietly=TRUE)){install.packages("grDevices",update=F)}
 if(!require("igraph",quietly=TRUE)){install.packages("igraph",update=F)}
 if(!require("magick",quietly=TRUE)){install.packages("magick",update=F)}
 if(!require("parallel",quietly=TRUE)){install.packages("parallel",update=F)} # base
+if(!require("pdftools",quietly=TRUE)){install.packages("pdftools",update=F)}
 if(!require("plyr",quietly=TRUE)){install.packages("plyr",update=F)}
 if(!require("quarto",quietly=TRUE)){install.packages("quarto",update=F)}
 if(!require("Rgraphviz",quietly=TRUE)){BiocManager::install("Rgraphviz",update=F)}
